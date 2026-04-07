@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Loading...</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="center dark">
+
+    <audio id="clickSound" src="click.mp3"></audio>
+
+    <h2 class="fade-in">Loading...</h2>
+    <div class="spinner"></div>
+
+    <script src="script.js"></script>
+    <script>
+        setTimeout(() => {
+            playSound();
+            window.location.href = "form.html";
+        }, 3000);
+    </script>
+
+</body>
+</html>

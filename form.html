@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+
+    <audio id="clickSound" src="click.mp3"></audio>
+
+    <div class="card">
+        <h2>Introduce Yourself</h2>
+
+        <form onsubmit="submitForm(event)">
+            <input type="text" placeholder="Name" required>
+            <input type="text" placeholder="Class" required>
+            <input type="text" placeholder="School" required>
+            <input type="text" placeholder="Location" required>
+            <input type="number" placeholder="Age" required>
+            <input type="date" required>
+
+            <button type="submit" class="btn">Submit</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
